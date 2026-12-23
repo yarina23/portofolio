@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fit In | Yarina Gergely-Oderuc</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Yarina Gergely-Oderuc — Portfolio</a>
+<nav><a href="index.html#projects" aria-current="page">Work</a><a href="about.html">About me</a><a href="docs/cv.pdf" target="_blank">Resume / CV</a></nav>
+</header>
+<main>
+<article class="case"><h1>Fit In</h1><p class="tags">Unity (C#), Solo Project</p><img class="poster" src="images/FitInPoster.png" alt="Fit In poster"><section><h2>Concept Overview</h2><p>A never-ending 3D arcade reflex dodger (inspired by <i>Hole in the Wall</i> and <i>Super Hexagon</i>) where you move, jump, and crouch to fit through incoming walls without getting hit or pushed off the platform.</p></section><section><h2>Core Loop and Design Pillars</h2><p><b>Core loop:</b> Move → Jump / Crouch → Dodge incoming walls → Survive longer → Set a new Highscore.</p><p><b>Design pillars:</b> Precision, Survival Pressure, and “One More Run” replayability.</p></section><section><h2>Scripting</h2><ul><li><b>Player Movement (C#):</b> Implemented responsive WASD movement, Space to jump (to reach higher cutouts), and Shift to crouch (squishing down and slowing movement for precision).</li><li><b>Walls Moving Towards a Target (C#):</b> Scripted wall spawning and movement towards the player's platform, progressing through 4 tutorial walls, 10 alternating accommodation walls, and an endless acceleration phase.</li></ul></section><section><h2>UI</h2><p>Designed the in-game HUD, including the live score counter, 3-heart health indicator, and clear tutorial prompts (“Move using WASD”, “Press SPACE to jump”, “Press SHIFT to crouch”), along with the Game Over / Menu overlay (Your Score, Highscore, Play Again, Menu, and Quit).</p><img class="shot" src="images/FitInGameplay.png" alt="Fit In gameplay with HUD"></section><p class="back"><a class="btn" href="index.html#projects">Back to projects</a></p></article>
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pascal's Great Escape | Yarina Gergely-Oderuc</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Yarina Gergely-Oderuc — Portfolio</a>
+<nav><a href="index.html#projects" aria-current="page">Work</a><a href="about.html">About me</a><a href="docs/cv.pdf" target="_blank">Resume / CV</a></nav>
+</header>
+<main>
+<article class="case"><h1>Pascal's Great Escape</h1><p class="tags">Unreal Engine 5, Team Project</p><img class="poster" src="images/PosterPascal.jpg" alt="Pascal's Great Escape poster" onerror="this.onerror=null;this.src='images/PosterPascal.jpeg'"><section><h2>Concept Overview</h2><p>A single-player 2.5D escape game where you play as Pascal, a courageous chameleon who is about to become the “main ingredient” in a bad witch's newest potion. To avoid ending up in her cauldron, Pascal has to navigate a treacherous escape route through the witch's urban apartment using his tongue-grapple and stealth.</p><p><b>My role:</b> Narrative Designer, Sound / SFX Designer, Level Designer, and Trailer Editor.</p></section><section><h2>Narrative Cutscenes</h2><p>Authored the foundational 50-second intro cutscene script, prioritizing auditory storytelling and comedic timing, built around a continuous slow zoom-out from Pascal's cage to a wide shot of the witch's lair. Designed the high-stakes ending cutscene (“leap for freedom”) using a stationary 2.5D camera, a visceral door-slam sound cue, and a sharp vocal cue from the witch for a suspenseful cut-to-black hook.</p></section><section><h2>Custom Foley &amp; Music</h2><p>Avoided stock libraries entirely and built a 100% original Foley soundscape in Audacity, recording and processing footsteps, tongue-flicks, cage doors, and environmental effects from scratch. Segmented Camille Saint-Saëns' <i>Danse Macabre</i> into modular loops and integrated them via spatial trigger boxes to create a dynamic, adaptive soundtrack that shifts intensity as Pascal progresses.</p></section><section><h2>2.5D Greyboxing</h2><p>Started with paper prototyping to map level flow and catch “dead zones” early, then moved into Unreal Engine greyboxing with placeholders to test shelving verticality and tongue-grapple reach before final art was added.</p><div class="grid"><img class="shot" src="images/LevelPascal.png" alt="Pascal level greybox"><img class="shot" src="images/LevelPascalAgain.png" alt="Pascal level layout"></div></section><section><h2>Unreal Engine Blueprints</h2><ul><li><b>Glowing Key:</b> Converted the key's static material into a Dynamic Material Instance driven by a Timeline and timer to create a pulsating visual signpost.</li><li><b>Opening Cage Door:</b> Linked the door-open event to a Play Sound at Location trigger and a Timeline + Lerp (0° to 90°) on a custom pivot so the door swings realistically without using Event Tick.</li><li><b>Camera Lookahead:</b> Used normalized input values and FInterp To nodes on the Spring Arm's socket offset so the camera floats organically toward the lookahead target while keeping collision logic intact.</li></ul></section><section><h2>60-Second Trailer</h2><p>Filmed and edited the official 60-second game trailer, capturing cinematic in-engine footage in UE5 and editing it in VSDC Free Video Editor, timed to the orchestral score (inspired by <i>Little Nightmares</i> and <i>Unravel</i>).</p><p><a class="btn ghost" href="https://www.youtube.com/watch?v=jYidoV52SQ4" target="_blank" rel="noopener">Watch on YouTube</a></p></section><p class="back"><a class="btn" href="index.html#projects">Back to projects</a></p></article>
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Yarina Gergely-Oderuc</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Yarina Gergely-Oderuc — Portfolio</a>
+<nav><a href="index.html#projects" aria-current="page">Work</a><a href="about.html">About me</a><a href="docs/cv.pdf" target="_blank">Resume / CV</a></nav>
+</header>
+<main>
+<div class="hero">
+<section>
+<p class="pill">Open for internships!</p>
+<h1>Hey, I'm Yarina!</h1>
+<img class="avatar" src="images/profile.jpg" alt="Yarina" onerror="this.remove()">
+<p>Crafting playful mechanics, level designs and atmospheric soundscapes with code and music. Multi-engine developer with a passion for bringing games to life through interactive systems, Foley and original music.</p>
+<p class="tags">2× game jam winner, Unity, Unreal Engine, Figma UI/UX, C#, Blueprints, sound design and Foley</p>
+<a class="btn" href="#projects">Explore my games</a> <button class="btn pink" id="listen">Listen to my audio reel</button> <a class="btn ghost" href="docs/cv.pdf" target="_blank">View CV</a>
+</section>
+<section id="audio-reel" class="reel" tabindex="-1">
+<h2>Audio and music reel</h2>
+<div class="grid two"><div class="track "><button class="play" aria-label="Play Cutscene Audio">▶</button><div><b>Cutscene Audio</b><small>SFX, Dungeon Delivery</small><progress max="100" value="0"></progress><small class="time">0:00</small></div><audio preload="metadata"><source src="audio/CutsceneAudio.mp3"><source src="audio/CutsceneAudio.wav"><source src="audio/CutsceneAudio.m4a"><source src="audio/CutsceneAudio.ogg"><source src="audio/CutsceneAudio.mp4"></audio></div><div class="track "><button class="play" aria-label="Play Cutscene Voiceover">▶</button><div><b>Cutscene Voiceover</b><small>SFX, Pascal's Great Escape</small><progress max="100" value="0"></progress><small class="time">0:00</small></div><audio preload="metadata"><source src="audio/CutsceneVoiceover.mp3"><source src="audio/CutsceneVoiceover.wav"><source src="audio/CutsceneVoiceover.m4a"><source src="audio/CutsceneVoiceover.ogg"><source src="audio/CutsceneVoiceover.mp4"></audio></div><div class="track "><button class="play" aria-label="Play Enemy Powerup">▶</button><div><b>Enemy Powerup</b><small>SFX, Dungeon Delivery</small><progress max="100" value="0"></progress><small class="time">0:00</small></div><audio preload="metadata"><source src="audio/EnemyPoweup.mp3"><source src="audio/EnemyPoweup.wav"><source src="audio/EnemyPoweup.m4a"><source src="audio/EnemyPoweup.ogg"><source src="audio/EnemyPoweup.mp4"></audio></div><div class="track "><button class="play" aria-label="Play Animal Sounds for Monsters">▶</button><div><b>Animal Sounds for Monsters</b><small>SFX, Brainrot</small><progress max="100" value="0"></progress><small class="time">0:00</small></div><audio preload="metadata"><source src="audio/monstersound.mp3"><source src="audio/monstersound.wav"><source src="audio/monstersound.m4a"><source src="audio/monstersound.ogg"><source src="audio/monstersound.mp4"></audio></div><div class="track "><button class="play" aria-label="Play MC Death Jingle">▶</button><div><b>MC Death Jingle</b><small>SFX, Fit In</small><progress max="100" value="0"></progress><small class="time">0:00</small></div><audio preload="metadata"><source src="audio/McDeathJingle.mp3"><source src="audio/McDeathJingle.wav"><source src="audio/McDeathJingle.m4a"><source src="audio/McDeathJingle.ogg"><source src="audio/McDeathJingle.mp4"></audio></div></div>
+<div class="track music"><button class="play" aria-label="Play Music Loop">▶</button><div><b>Music Loop</b><small>Music, Fit In</small><input type="range" min="0" max="100" value="0" aria-label="Seek"><small class="time">0:00</small></div><audio preload="metadata"><source src="audio/MusicLoop.mp3"><source src="audio/MusicLoop.wav"><source src="audio/MusicLoop.m4a"><source src="audio/MusicLoop.ogg"><source src="audio/MusicLoop.mp4"></audio></div>
+</section>
+</div>
+<section id="projects"><h2>Featured projects</h2><div class="grid">
+<article class="card"><img src="images/IndexPascal.png" alt="Pascal's Great Escape screenshot"><h3>Pascal's Great Escape</h3><p class="tags">Unreal Engine 5, team project</p><ul><li>Narrative cutscene scripting and 2.5D level design</li><li>100% custom Foley made in Audacity</li><li>Blueprint glowing key and cage door</li></ul><a class="btn" href="pascal.html">View case study</a></article>
+<article class="card"><img src="images/IndexRainworld.png" alt="Rainworld: The Water Cycle screenshot"><h3>Rainworld: The Water Cycle</h3><p class="tags">Unreal Engine 5, solo project</p><ul><li>Merge, shrink and vapor mechanics</li><li>River valley level with routing and kill pads</li><li>Paper prototype, storyboard and reflection</li></ul><a class="btn" href="rainworld.html">View case study</a></article>
+<article class="card"><img src="images/IndexFitIn.png" alt="Fit In screenshot"><h3>Fit In</h3><p class="tags">Unity (C#), solo project</p><ul><li>Movement, jumping and crouching</li><li>Wall spawning with rising speed</li><li>GDD, postmortem and development diary</li></ul><a class="btn" href="fit-in.html">View case study</a></article>
+</div></section>
+<section><h2>Game Jam Victories: 2× First Place</h2><div class="grid"><article class="card win"><img src="images/IndexDungeonDelivery.png" alt="Dungeon Delivery screenshot"><h3>🏆 Game Jam — Dungeon Delivery</h3><p>Rapid prototyping, asset integration and modular audio.</p><a class="btn" href="dungeon-delivery.html">View case study</a></article><article class="card win"><img src="images/IndexBrainrot.png" alt="Brainrot screenshot"><h3>🏆 Game Jam — Brainrot</h3><p>Scoped, programmed and won among 5 teams.</p><a class="btn" href="brainrot.html">View case study</a></article></div></section>
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>

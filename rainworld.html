@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rainworld — The Water Cycle | Yarina Gergely-Oderuc</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">Yarina Gergely-Oderuc — Portfolio</a>
+<nav><a href="index.html#projects" aria-current="page">Work</a><a href="about.html">About me</a><a href="docs/cv.pdf" target="_blank">Resume / CV</a></nav>
+</header>
+<main>
+<article class="case"><h1>Rainworld — The Water Cycle</h1><p class="tags">Unreal Engine 5, Solo Project</p><section><h2>Concept Overview</h2><p>A first-person exploration RPG where you play as a sentient water drop completing the natural water cycle: falling from a cloud, navigating the terrain, merging with other bodies of water, and evaporating back into the sky. Initially planned as a complex cityscape, I pivoted to a natural cave and river valley to match scope and focus on mechanics and atmosphere.</p></section><section><h2>Paper Prototypes and Storyboard</h2><p>Created notebook sketches and an opening cutscene storyboard mapping the drop's fall onto a flower (custom-modeled in Blender so its pieces could animate in the intro sequence) and its journey across the Field, River, and Cave zones.</p><div class="grid"><img class="shot" src="images/EarlyRainworld.png" alt="Early Rainworld work"></div></section><section><h2>Valley Terrain Routing</h2><p>Sculpted the level as a natural valley with high cliffs on either side, using negative space to silently funnel the player toward the objective. Made dry land deadly so the player stays on track inside water and humid areas, keeping the movement fluid and intuitive.</p><div class="grid"><img class="shot" src="images/LandscapingRainworld.png" alt="Rainworld landscaping"><img class="shot" src="images/LandscapeRainworld2.png" alt="Rainworld landscape"></div></section><section><h2>Unreal Engine Blueprints</h2><ul><li><b>Merge:</b> Pressing E triggers a magnet pull via Event Tick that detects overlapping blob-tagged droplets and pulls them in to increase player mass.</li><li><b>Shrink:</b> Pressing Q expels accumulated water mass to manipulate objects, with a check preventing the player from shrinking below a minimum size.</li><li><b>Speed:</b> Trigger volumes temporarily boost maximum walk speed for 15 seconds (then reset to 700) to fix sluggish river pacing and simulate a rushing current.</li><li><b>Kill Pads:</b> Invisible trigger volumes that detect the player, destroy the actor, and display a custom death UI.</li><li><b>Vapor:</b> Pressing F / R toggles between water mesh and Niagara steam particles, unlocking vertical Z-axis movement to ascend back to the cloud.</li></ul></section><section><h2>Final Renders</h2><img class="shot" src="images/FinalRecndeerRainworld.png" alt="Rainworld final render"></section><p class="back"><a class="btn" href="index.html#projects">Back to projects</a></p></article>
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>
